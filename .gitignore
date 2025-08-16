@@ -56,3 +56,29 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.temp
+
+# Test files
+test_output/
+*.test
+coverage.xml
+.coverage
+htmlcov/
+
+# Environment variables
+.env.local
+.env.production
+.env.staging
+
+# Cache
+.cache/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# Deployment
+.vercel
+.netlify
